@@ -1,0 +1,2229 @@
+{
+  "reviewed": "2026-12-14",
+  "sources": {
+    "diet": [
+      "WHO · 健康饮食",
+      "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    ],
+    "activity": [
+      "WHO · 身体活动建议",
+      "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
+    ],
+    "chronic": [
+      "CDC · 慢性病风险预防",
+      "https://www.cdc.gov/chronic-disease/prevention/index.html"
+    ],
+    "stroke": [
+      "CDC · 卒中症状与急救",
+      "https://www.cdc.gov/stroke/signs-symptoms/"
+    ],
+    "heart": [
+      "CDC · 心脏病预防",
+      "https://www.cdc.gov/heart-disease/prevention/"
+    ],
+    "ataxia": [
+      "NHS · 共济失调的原因",
+      "https://www.nhs.uk/conditions/ataxia/causes/"
+    ],
+    "throat": [
+      "NHS · 咽痛",
+      "https://www.nhs.uk/symptoms/sore-throat/"
+    ],
+    "larynx": [
+      "NHS · 喉炎",
+      "https://www.nhs.uk/conditions/laryngitis/"
+    ],
+    "bronchitis": [
+      "NHS · 支气管炎",
+      "https://www.nhs.uk/conditions/bronchitis/"
+    ],
+    "respiratory": [
+      "CDC · 呼吸道感染与预防",
+      "https://www.cdc.gov/respiratory-viruses/about/index.html"
+    ],
+    "thyroid": [
+      "Mayo Clinic · 甲状腺与补碘",
+      "https://www.mayoclinic.org/diseases-conditions/hypothyroidism/expert-answers/hypothyroidism-iodine/faq-20057929"
+    ],
+    "adrenal": [
+      "NIDDK · 肾上腺功能不全",
+      "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease"
+    ],
+    "adrenalTx": [
+      "NIDDK · 肾上腺功能不全的治疗",
+      "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/treatment"
+    ],
+    "reflux": [
+      "NIDDK · 胃食管反流与饮食",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition"
+    ],
+    "hernia": [
+      "NHS · 食管裂孔疝",
+      "https://www.nhs.uk/conditions/hiatus-hernia/"
+    ],
+    "liver": [
+      "NIDDK · 脂肪性肝病与饮食",
+      "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/eating-diet-nutrition"
+    ],
+    "hepatitis": [
+      "CDC · 乙肝预防",
+      "https://www.cdc.gov/hepatitis-b/prevention/"
+    ],
+    "gallbladder": [
+      "NIDDK · 胆结石与饮食",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/eating-diet-nutrition"
+    ],
+    "ulcer": [
+      "NIDDK · 消化性溃疡与饮食",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/eating-diet-nutrition"
+    ],
+    "pancreas": [
+      "NIDDK · 胰腺炎",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis"
+    ],
+    "diabetes": [
+      "NIDDK · 预防2型糖尿病",
+      "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+    ],
+    "spleen": [
+      "NHS · 脾脏疾病与脾切除",
+      "https://www.nhs.uk/tests-and-treatments/spleen-problems-and-spleen-removal/"
+    ],
+    "celiac": [
+      "NIDDK · 乳糜泻饮食",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition"
+    ],
+    "celiacTest": [
+      "NIDDK · 乳糜泻检查",
+      "https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/digestive-diseases/celiac-disease-health-care-professionals"
+    ],
+    "colon": [
+      "美国癌症协会 · 结直肠癌预防",
+      "https://www.cancer.org/cancer/types/colon-rectal-cancer/causes-risks-prevention/prevention.html"
+    ],
+    "screening": [
+      "CDC · 降低结直肠癌风险",
+      "https://www.cdc.gov/colorectal-cancer/prevention/index.html"
+    ],
+    "hemorrhoids": [
+      "NIDDK · 痔与膳食纤维",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/eating-diet-nutrition"
+    ],
+    "appendix": [
+      "NIDDK · 阑尾炎",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis"
+    ],
+    "kidney": [
+      "NIDDK · 慢性肾病预防",
+      "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/prevention"
+    ],
+    "stones": [
+      "NIDDK · 尿路结石与饮食",
+      "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+    ],
+    "bladder": [
+      "NIDDK · 膀胱感染与饮食",
+      "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/eating-diet-nutrition"
+    ],
+    "bladderCare": [
+      "NIDDK · 膀胱健康",
+      "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/prevention"
+    ],
+    "prostate": [
+      "NIDDK · 前列腺常见问题",
+      "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems"
+    ],
+    "epididymis": [
+      "CDC · 附睾炎",
+      "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
+    ],
+    "testis": [
+      "英国泌尿外科医师协会 · 睾丸扭转",
+      "https://www.baus.org.uk/trainees/testicular_torsion.aspx"
+    ],
+    "semen": [
+      "NHS · 血精",
+      "https://www.nhs.uk/symptoms/blood-in-semen/"
+    ],
+    "pid": [
+      "CDC · 盆腔炎预防",
+      "https://www.cdc.gov/pid/about/"
+    ],
+    "ovary": [
+      "NHS · 卵巢囊肿",
+      "https://www.nhs.uk/conditions/ovarian-cyst/"
+    ],
+    "fibroids": [
+      "NHS · 子宫肌瘤",
+      "https://www.nhs.uk/conditions/fibroids/"
+    ],
+    "hpv": [
+      "WHO · 宫颈癌预防与筛查",
+      "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+    ],
+    "vagina": [
+      "NHS · 阴道炎",
+      "https://www.nhs.uk/conditions/vaginitis/"
+    ],
+    "skin": [
+      "美国皮肤科学会 · 防晒建议",
+      "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/choosing-right-sunscreen"
+    ],
+    "ovaryScreen": [
+      "CDC · 卵巢癌筛查的局限",
+      "https://www.cdc.gov/ovarian-cancer/screening/index.html"
+    ],
+    "prostateScreen": [
+      "CDC · 前列腺癌筛查决策",
+      "https://www.cdc.gov/prostate-cancer/screening/get-screened.html"
+    ],
+    "lungScreen": [
+      "CDC · 肺癌筛查适用人群",
+      "https://www.cdc.gov/lung-cancer/screening/"
+    ],
+    "vas": [
+      "Cleveland Clinic · 输精管与相关疾病",
+      "https://my.clevelandclinic.org/health/body/22763-vas-deferens"
+    ],
+    "seminal": [
+      "Cleveland Clinic · 精囊与相关疾病",
+      "https://my.clevelandclinic.org/health/body/22433-seminal-vesicle"
+    ],
+    "ulcerCause": [
+      "NIDDK · 消化性溃疡的症状与病因",
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes"
+    ],
+    "aspirin": [
+      "FDA · 使用阿司匹林预防心血管事件前须知",
+      "https://www.fda.gov/drugs/safe-use-aspirin/using-aspirin-lower-your-risk-heart-attack-or-stroke-what-you-should-know"
+    ],
+    "cognition": [
+      "NIA · 认知健康与老年人",
+      "https://www.nia.nih.gov/health/brain-health/cognitive-health-and-older-adults"
+    ],
+    "foodSafety": [
+      "CDC · 诺如病毒与食品卫生",
+      "https://www.cdc.gov/norovirus/prevention/"
+    ],
+    "diaphragm": [
+      "Cleveland Clinic · 膈肌与相关问题",
+      "https://my.clevelandclinic.org/health/diseases/21578-diaphragm"
+    ],
+    "urethra": [
+      "Cleveland Clinic · 尿道狭窄",
+      "https://my.clevelandclinic.org/health/diseases/urethral-stricture"
+    ],
+    "thyroidNodule": [
+      "美国甲状腺协会 · 甲状腺结节",
+      "https://www.thyroid.org/thyroid-nodules/"
+    ],
+    "skinDiet": [
+      "美国皮肤科学会 · 饮食与痤疮",
+      "https://www.aad.org/public/diseases/acne/causes/diet"
+    ],
+    "eczemaDiet": [
+      "美国湿疹协会 · 饮食与湿疹",
+      "https://nationaleczema.org/eczema-management/diet-nutrition/"
+    ],
+    "teeth": [
+      "NHS · 正确清洁牙齿",
+      "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+    ],
+    "gums": [
+      "NHS · 牙龈疾病",
+      "https://www.nhs.uk/conditions/gum-disease/"
+    ],
+    "sugarTeeth": [
+      "WHO · 糖与龋齿",
+      "https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries"
+    ],
+    "dentalUrgent": [
+      "NHS · 牙脓肿",
+      "https://www.nhs.uk/conditions/dental-abscess/"
+    ],
+    "eyes": [
+      "美国国家眼科研究所 · 日常护眼",
+      "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/keep-your-eyes-healthy"
+    ],
+    "eyeExam": [
+      "美国国家眼科研究所 · 散瞳眼底检查",
+      "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/get-dilated-eye-exam"
+    ],
+    "retina": [
+      "美国国家眼科研究所 · 视网膜脱离",
+      "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment"
+    ],
+    "rhinitis": [
+      "NHS · 过敏性鼻炎",
+      "https://www.nhs.uk/conditions/allergic-rhinitis/"
+    ],
+    "sinusitis": [
+      "NHS · 鼻窦炎",
+      "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+    ],
+    "nasalWater": [
+      "CDC · 安全洗鼻用水",
+      "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html"
+    ],
+    "ears": [
+      "WHO · 耳部护理",
+      "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-ear-care/"
+    ],
+    "noise": [
+      "NIDCD · 噪声如何损伤听力",
+      "https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing"
+    ],
+    "suddenHearing": [
+      "NIDCD · 突发感音神经性听力下降",
+      "https://www.nidcd.nih.gov/health/sudden-deafness"
+    ],
+    "shoulder": [
+      "NHS · 肩痛",
+      "https://www.nhs.uk/symptoms/shoulder-pain/"
+    ],
+    "elbow": [
+      "NHS · 网球肘",
+      "https://www.nhs.uk/conditions/tennis-elbow/"
+    ],
+    "carpal": [
+      "NHS · 腕管综合征",
+      "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+    ],
+    "sprains": [
+      "NHS · 扭伤与拉伤",
+      "https://www.nhs.uk/conditions/sprains-and-strains/"
+    ],
+    "arthritis": [
+      "NICE · 骨关节炎管理",
+      "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations"
+    ],
+    "dvt": [
+      "NHS · 深静脉血栓",
+      "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+    ],
+    "plantar": [
+      "NHS · 足底筋膜炎",
+      "https://www.nhs.uk/conditions/plantar-fasciitis/"
+    ],
+    "athletesFoot": [
+      "NHS · 足癣（脚气）",
+      "https://www.nhs.uk/conditions/athletes-foot/"
+    ],
+    "boneNutrition": [
+      "NIAMS · 钙、维生素D与骨骼健康",
+      "https://www.niams.nih.gov/health-topics/calcium-and-vitamin-d-important-bone-health"
+    ],
+    "diabeticFoot": [
+      "NIDDK · 糖尿病足部护理",
+      "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
+    ],
+    "nosebleed": [
+      "NHS · 鼻出血",
+      "https://www.nhs.uk/conditions/nosebleed/"
+    ]
+  },
+  "organs": [
+    {
+      "id": "brain",
+      "name": "大脑",
+      "system": "神经系统",
+      "role": "参与思考、记忆、感觉与随意运动。",
+      "conditions": [
+        [
+          "脑卒中",
+          "血管堵塞或出血；高血压、吸烟等是可干预风险。"
+        ],
+        [
+          "认知功能障碍",
+          "原因多样，随年龄增加更常见；不能靠补脑食品保证预防。"
+        ]
+      ],
+      "habits": [
+        "了解并管理血压、血糖与血脂；已有异常时按医嘱治疗。",
+        "不吸烟；规律活动、保持社交和学习，安排充足睡眠。"
+      ],
+      "foods": [
+        "主食部分换成燕麦、糙米；搭配蔬菜、豆类和鱼。",
+        "少吃腌菜、加工肉和含糖饮料，帮助控制血管风险。"
+      ],
+      "note": "核桃可作为普通坚果适量食用，没有食物能单独预防卒中或治好记忆障碍。",
+      "urgent": "突然口角歪斜、单侧无力、说话不清、视力异常或剧烈头痛：立即拨打120，即使自行缓解也要急诊。",
+      "soon": "记忆或行为改变逐渐加重并影响生活，应就诊评估。",
+      "refs": [
+        "stroke",
+        "heart",
+        "chronic",
+        "cognition"
+      ],
+      "rects": [
+        [
+          178,
+          128,
+          83,
+          48
+        ]
+      ],
+      "point": [
+        447,
+        151
+      ]
+    },
+    {
+      "id": "cerebellum",
+      "name": "小脑",
+      "system": "神经系统",
+      "role": "维持平衡，协调动作。",
+      "conditions": [
+        [
+          "小脑卒中",
+          "可出现突然眩晕、步态不稳、协调困难。"
+        ],
+        [
+          "共济失调相关疾病",
+          "可与遗传、酒精、营养缺乏或其他神经疾病有关。"
+        ]
+      ],
+      "habits": [
+        "管理血压等血管风险，避免长期大量饮酒。",
+        "防范跌倒和头部外伤；持续不稳应查明原因。"
+      ],
+      "foods": [
+        "均衡吃谷物、蔬菜、豆类及蛋奶鱼肉，避免长期单一或极端节食。",
+        "严格素食或怀疑维生素B12缺乏时，咨询是否需强化食品或补充。"
+      ],
+      "note": "补维生素仅适用于缺乏等特定情况，不能预防遗传性共济失调。",
+      "urgent": "突然站不稳、走不了，伴复视、言语不清或剧烈头痛：立即120；不要只当作普通眩晕。",
+      "soon": "反复跌倒、动作越来越不协调，尽早神经内科评估。",
+      "refs": [
+        "ataxia",
+        "stroke"
+      ],
+      "rects": [
+        [
+          634,
+          202,
+          90,
+          47
+        ]
+      ],
+      "point": [
+        558,
+        226
+      ]
+    },
+    {
+      "id": "brainstem",
+      "name": "脑干",
+      "system": "神经系统",
+      "role": "连接脑与脊髓，参与呼吸、吞咽与意识维持。",
+      "conditions": [
+        [
+          "脑干卒中",
+          "可影响吞咽、眼球运动和肢体活动。"
+        ],
+        [
+          "脑干损伤",
+          "可由外伤等造成；并非都能用生活习惯预防。"
+        ]
+      ],
+      "habits": [
+        "控制血压、血糖、血脂并戒烟。",
+        "乘车系安全带，骑行佩戴合格头盔，预防头颈外伤。"
+      ],
+      "foods": [
+        "采用低盐、蔬菜和全谷物丰富的饮食，支持血管健康。",
+        "出现吞咽障碍应先评估进食安全，不能自行强行喂水。"
+      ],
+      "note": "没有针对脑干的专门保健食品；防外伤和控制血管风险更实际。",
+      "urgent": "突然吞咽困难、复视、说话不清、肢体无力或意识异常：立即120。",
+      "soon": "持续吞咽呛咳或不明原因复视，应尽快就医。",
+      "refs": [
+        "stroke",
+        "heart"
+      ],
+      "rects": [
+        [
+          197,
+          197,
+          83,
+          48
+        ]
+      ],
+      "point": [
+        487,
+        220
+      ]
+    },
+    {
+      "id": "pharynx",
+      "name": "咽",
+      "system": "呼吸系统",
+      "role": "食物与空气通过的共同通道。",
+      "conditions": [
+        [
+          "急性咽炎",
+          "常见于病毒感染，也可能为细菌感染。"
+        ],
+        [
+          "慢性咽部不适",
+          "可与烟雾、过敏、鼻后滴流或反流相关。"
+        ]
+      ],
+      "habits": [
+        "洗手、通风，避开烟草和刺激性粉尘。",
+        "持续症状先判断原因；抗生素不能预防病毒性咽炎。"
+      ],
+      "foods": [
+        "不适时选择温凉、易吞咽食物，如软饭、蛋羹和汤。",
+        "适量饮水；避免烫口和会明显加重自身症状的食物。"
+      ],
+      "note": "润喉食品可能缓解不适，不能替代感染或反流的治疗。",
+      "urgent": "呼吸困难、吞不下口水或流涎、症状迅速加重：立即急诊，严重时120。",
+      "soon": "咽痛超过一周不改善、反复发生或有持续颈部肿块，应就医。",
+      "refs": [
+        "throat",
+        "respiratory"
+      ],
+      "rects": [
+        [
+          207,
+          270,
+          53,
+          42
+        ]
+      ],
+      "point": [
+        462,
+        290
+      ]
+    },
+    {
+      "id": "larynx",
+      "name": "喉",
+      "system": "呼吸系统",
+      "role": "发声并帮助保护气道。",
+      "conditions": [
+        [
+          "喉炎",
+          "感染、反流或刺激可引起声嘶。"
+        ],
+        [
+          "声带劳损相关病变",
+          "过度用嗓可导致声带结节等问题。"
+        ]
+      ],
+      "habits": [
+        "戒烟、减少粉尘刺激，避免持续喊叫和过度用嗓。",
+        "声嘶时减少说话，也不要用耳语强行发声；反流者管理反流。"
+      ],
+      "foods": [
+        "适量饮水，保持正常营养。",
+        "若有反流，减少过饱和临睡前进食，按个人诱因调整。"
+      ],
+      "note": "没有能预防声带结节或喉癌的特效食物。",
+      "urgent": "吸气困难、喉部明显肿胀或发出异常喘鸣：立即120。",
+      "soon": "声嘶两周仍不改善或反复发生，尤其吸烟者，需耳鼻喉科检查。",
+      "refs": [
+        "larynx",
+        "reflux"
+      ],
+      "rects": [
+        [
+          651,
+          304,
+          54,
+          46
+        ]
+      ],
+      "point": [
+        511,
+        330
+      ]
+    },
+    {
+      "id": "thyroid",
+      "name": "甲状腺",
+      "system": "内分泌系统",
+      "role": "分泌甲状腺激素，调节代谢。",
+      "conditions": [
+        [
+          "甲亢、甲减",
+          "激素过多或不足，常与自身免疫等原因有关。"
+        ],
+        [
+          "甲状腺结节",
+          "较常见，大多数为良性，按风险评估随访。"
+        ]
+      ],
+      "habits": [
+        "有持续心悸、怕热、怕冷或颈部肿大时检查甲状腺功能。",
+        "避免自行服用补碘片、海藻保健品或所谓甲状腺调理产品。"
+      ],
+      "foods": [
+        "通常在限盐前提下使用加碘盐，食物保持多样。",
+        "已有甲亢或有特殊治疗要求者，是否限碘按医生方案。"
+      ],
+      "note": "碘并非越多越好；桥本甲状腺炎、甲减也不等于都要额外补碘。",
+      "urgent": "颈部肿大伴呼吸困难，或高热、严重心悸和意识异常：急诊。",
+      "soon": "颈部肿块增长、持续声嘶、明显心悸或体重异常变化，尽快就诊。",
+      "refs": [
+        "thyroid",
+        "thyroidNodule"
+      ],
+      "rects": [
+        [
+          176,
+          328,
+          111,
+          48
+        ]
+      ],
+      "point": [
+        447,
+        352
+      ]
+    },
+    {
+      "id": "trachea",
+      "name": "气管",
+      "system": "呼吸系统",
+      "role": "把空气输送到支气管和肺。",
+      "conditions": [
+        [
+          "急性气管－支气管炎",
+          "通常为感染相关，咳嗽可持续数周。"
+        ],
+        [
+          "气道刺激与慢性炎症",
+          "烟草、粉尘等会损伤气道。"
+        ]
+      ],
+      "habits": [
+        "不吸烟、避免二手烟；有职业粉尘暴露时做好防护。",
+        "洗手通风，按当地建议接种适合的呼吸道疫苗。"
+      ],
+      "foods": [
+        "正常均衡饮食和适量饮水，生病食欲下降时保证能量及蛋白质。",
+        "梨等水果可正常吃，但不能清除气道炎症或替代治疗。"
+      ],
+      "note": "多数急性支气管炎与病毒有关，不要自行长期使用抗生素。",
+      "urgent": "呛咳后无法说话或呼吸、嘴唇发青：立即120并按调度指导急救。",
+      "soon": "咳血、胸痛或咳嗽超过三周不改善，应就医。",
+      "refs": [
+        "bronchitis",
+        "respiratory"
+      ],
+      "rects": [
+        [
+          166,
+          390,
+          96,
+          49
+        ]
+      ],
+      "point": [
+        484,
+        414
+      ]
+    },
+    {
+      "id": "esophagus",
+      "name": "食管",
+      "system": "消化系统",
+      "role": "把食物从咽部送入胃。",
+      "conditions": [
+        [
+          "胃食管反流、反流性食管炎",
+          "常表现为烧心、反酸。"
+        ],
+        [
+          "吞咽梗阻相关疾病",
+          "可能涉及狭窄或肿瘤，需要检查。"
+        ]
+      ],
+      "habits": [
+        "有夜间反流时，进食后至少三小时再躺下或睡觉。",
+        "超重者合理减重，戒烟，避免经常饮酒和烫口食物。"
+      ],
+      "foods": [
+        "选择适量、均衡的餐食；避免一次吃得过饱。",
+        "咖啡、油腻、辛辣等只在确实诱发自身反流时减少，不必一律禁食。"
+      ],
+      "note": "调整饮食有助于反流症状，但不能代替对进行性吞咽困难的检查。",
+      "urgent": "食物卡住吞不下口水、呕血或伴晕厥的黑便：急诊。",
+      "soon": "吞咽越来越困难、吞咽痛或不明原因消瘦，应尽快消化科就诊。",
+      "refs": [
+        "reflux"
+      ],
+      "rects": [
+        [
+          763,
+          410,
+          90,
+          50
+        ]
+      ],
+      "point": [
+        526,
+        435
+      ]
+    },
+    {
+      "id": "lung",
+      "name": "肺",
+      "system": "呼吸系统",
+      "role": "完成氧气与二氧化碳交换。",
+      "conditions": [
+        [
+          "肺炎、哮喘",
+          "感染和气道炎症可导致咳嗽、喘息。"
+        ],
+        [
+          "慢阻肺、肺癌",
+          "烟草暴露是重要风险，但不吸烟者也可能患病。"
+        ]
+      ],
+      "habits": [
+        "戒烟、避二手烟与职业粉尘；污染严重时减少暴露。",
+        "按当地年龄和风险建议接种疫苗；哮喘或慢阻肺患者坚持规范管理。"
+      ],
+      "foods": [
+        "摄入蔬菜、完整水果和足够蛋白质，支持整体营养。",
+        "不要依赖清肺茶、排毒食品或大剂量维生素来抵消吸烟伤害。"
+      ],
+      "note": "高风险吸烟人群是否需要低剂量CT筛查，应按当地指南评估；并非人人每年都需CT。",
+      "urgent": "严重呼吸困难、无法完整说话、发绀或意识不清：立即120。",
+      "soon": "咳血、持续胸痛、咳嗽不改善或活动后气促加重，及时就诊。",
+      "refs": [
+        "respiratory",
+        "bronchitis",
+        "chronic",
+        "lungScreen"
+      ],
+      "rects": [
+        [
+          161,
+          495,
+          63,
+          48
+        ],
+        [
+          784,
+          495,
+          67,
+          48
+        ]
+      ],
+      "point": [
+        635,
+        519
+      ]
+    },
+    {
+      "id": "heart",
+      "name": "心脏",
+      "system": "循环系统",
+      "role": "推动血液循环，向全身供血。",
+      "conditions": [
+        [
+          "冠心病、心肌梗死",
+          "与动脉粥样硬化有关。"
+        ],
+        [
+          "心律失常、心力衰竭",
+          "病因多样，需要个体评估与长期管理。"
+        ]
+      ],
+      "habits": [
+        "不吸烟；检测并管理血压、血糖和血脂。",
+        "循序渐进规律运动；已有心脏病或运动胸痛者先评估活动方案。"
+      ],
+      "foods": [
+        "常吃蔬菜、豆类、全谷物，以鱼和豆制品替换部分肥肉。",
+        "少盐、少加工肉，减少饱和脂肪和含糖饮料。"
+      ],
+      "note": "保健品不能代替降压、降脂等治疗；不要自行用阿司匹林做一级预防。",
+      "urgent": "持续胸部压榨痛或不适，伴出汗、气短、恶心，或突发晕厥：立即120，不自行驾车。",
+      "soon": "反复活动后胸闷、心悸、下肢水肿或夜间憋醒，应就医。",
+      "refs": [
+        "heart",
+        "activity",
+        "aspirin"
+      ],
+      "rects": [
+        [
+          787,
+          550,
+          107,
+          49
+        ]
+      ],
+      "point": [
+        558,
+        573
+      ]
+    },
+    {
+      "id": "diaphragm",
+      "name": "膈肌",
+      "system": "呼吸系统",
+      "role": "胸腹之间的主要呼吸肌。",
+      "conditions": [
+        [
+          "食管裂孔疝",
+          "胃的一部分经膈肌开口进入胸部，可伴反流。"
+        ],
+        [
+          "膈肌功能障碍",
+          "可与神经或肌肉疾病、手术损伤等有关，并不常见。"
+        ]
+      ],
+      "habits": [
+        "维持适宜体重，持续咳嗽或便秘应处理。",
+        "有反流者调整进餐与卧床间隔；持续气促先查病因。"
+      ],
+      "foods": [
+        "反流时尝试较小份餐食，减少自身会诱发症状的食物。",
+        "无症状者正常均衡饮食，不需专门补充呼吸肌营养品。"
+      ],
+      "note": "呼吸练习不能保证预防裂孔疝，也不能代替对膈肌功能异常的诊治。",
+      "urgent": "突发剧烈胸腹痛、反复干呕或明显呼吸困难：急诊。",
+      "soon": "持续反流、吞咽困难或平躺气促，尽快评估。",
+      "refs": [
+        "hernia",
+        "reflux",
+        "diaphragm"
+      ],
+      "rects": [
+        [
+          126,
+          608,
+          101,
+          47
+        ]
+      ],
+      "point": [
+        405,
+        633
+      ]
+    },
+    {
+      "id": "liver",
+      "name": "肝脏",
+      "system": "消化系统",
+      "role": "参与代谢、合成蛋白质及分泌胆汁。",
+      "conditions": [
+        [
+          "代谢相关脂肪性肝病",
+          "与超重、胰岛素抵抗等有关。"
+        ],
+        [
+          "病毒性、酒精相关肝病",
+          "可进展为肝硬化；各类肝病的预防方法不同。"
+        ]
+      ],
+      "habits": [
+        "维持适宜体重，少饮或不饮酒；已有肝病时咨询戒酒要求。",
+        "核对乙肝疫苗和感染状况，按风险检测；不用成分不明的草药或护肝产品。"
+      ],
+      "foods": [
+        "把含糖饮料换成白水，主食适量并增加全谷物和蔬菜。",
+        "鱼、蛋、豆制品等合理搭配，避免长期高热量饮食。"
+      ],
+      "note": "排毒果汁、护肝片不能替代肝炎治疗；乙肝或肝硬化者需按医嘱随访和肝癌监测。",
+      "urgent": "呕血、黑便伴头晕、意识改变或腹胀伴高热：急诊。",
+      "soon": "眼白变黄、尿色明显加深、不明原因乏力或肝功能异常，及时就医。",
+      "refs": [
+        "liver",
+        "hepatitis"
+      ],
+      "rects": [
+        [
+          131,
+          674,
+          101,
+          49
+        ]
+      ],
+      "point": [
+        367,
+        701
+      ]
+    },
+    {
+      "id": "gallbladder",
+      "name": "胆囊",
+      "system": "消化系统",
+      "role": "储存并浓缩胆汁。",
+      "conditions": [
+        [
+          "胆囊结石",
+          "可能无症状，也可能引起胆绞痛。"
+        ],
+        [
+          "胆囊炎",
+          "常与结石阻塞有关，可出现右上腹痛及发热。"
+        ]
+      ],
+      "habits": [
+        "维持适宜体重，减重循序渐进，避免极低热量速瘦。",
+        "保持规律活动；出现反复右上腹痛要评估结石。"
+      ],
+      "foods": [
+        "常吃全谷物、蔬菜和豆类，减少精制糖与油炸食品。",
+        "适量选择鱼和植物油等脂肪来源，无需完全无脂饮食。"
+      ],
+      "note": "已发生胆囊炎不能靠清淡饮食解决；所谓排石油疗法没有可靠依据。",
+      "urgent": "持续右上腹剧痛，伴发热、黄疸或呕吐：尽快急诊。",
+      "soon": "进食后反复右上腹疼痛，应消化科或普外科评估。",
+      "refs": [
+        "gallbladder"
+      ],
+      "rects": [
+        [
+          136,
+          733,
+          91,
+          48
+        ]
+      ],
+      "point": [
+        381,
+        761
+      ]
+    },
+    {
+      "id": "stomach",
+      "name": "胃",
+      "system": "消化系统",
+      "role": "储存、混合食物，参与消化。",
+      "conditions": [
+        [
+          "胃炎、消化性溃疡",
+          "幽门螺杆菌和非甾体抗炎药是重要相关因素。"
+        ],
+        [
+          "功能性消化不良",
+          "反复饱胀、上腹不适，需先排除其他病因。"
+        ]
+      ],
+      "habits": [
+        "有检测适应证时检查幽门螺杆菌，确诊后按医嘱治疗并复查。",
+        "戒烟；避免自行长期用布洛芬等止痛药，处方药调整先问医生。"
+      ],
+      "foods": [
+        "均衡、适量进食；不舒服时选择个人耐受的食物。",
+        "减少饮酒及明显诱发自身不适的食品，不需一律戒所有酸辣食物。"
+      ],
+      "note": "没有特定食物能治愈溃疡；长期只喝粥可能造成营养单一。",
+      "urgent": "呕血、柏油样黑便、突发剧烈腹痛或出血伴晕厥：立即急诊。",
+      "soon": "反复呕吐、贫血、不明原因消瘦或持续上腹痛，尽快就诊。",
+      "refs": [
+        "ulcer",
+        "ulcerCause"
+      ],
+      "rects": [
+        [
+          790,
+          676,
+          64,
+          47
+        ]
+      ],
+      "point": [
+        588,
+        698
+      ]
+    },
+    {
+      "id": "spleen",
+      "name": "脾脏",
+      "system": "免疫与皮肤",
+      "role": "过滤血液，参与免疫和血细胞清除。",
+      "conditions": [
+        [
+          "脾肿大、脾功能亢进",
+          "常是感染、肝病或血液病的表现。"
+        ],
+        [
+          "脾破裂",
+          "多与外伤相关，脾肿大时风险增加。"
+        ]
+      ],
+      "habits": [
+        "脾肿大时避免对抗性运动及腹部撞击，并查明病因。",
+        "脾切除或脾功能低下者与医生制定疫苗及感染应对计划。"
+      ],
+      "foods": [
+        "正常均衡饮食，保证蛋白质和多样食物来源。",
+        "贫血应先判断类型，不自行大量补铁或用食补代替检查。"
+      ],
+      "note": "现代解剖学的脾脏与中医的脾不是同一概念；没有食物能缩小病理性脾肿大。",
+      "urgent": "腹部外伤后左上腹或左肩痛、头晕晕厥；无脾者出现发热不适：紧急就医。",
+      "soon": "左上腹胀满、容易瘀青、反复感染或已发现脾大，需评估。",
+      "refs": [
+        "spleen"
+      ],
+      "rects": [
+        [
+          785,
+          728,
+          112,
+          47
+        ]
+      ],
+      "point": [
+        640,
+        748
+      ]
+    },
+    {
+      "id": "pancreas",
+      "name": "胰腺",
+      "system": "消化系统",
+      "role": "分泌消化酶，以及胰岛素等调节血糖的激素。",
+      "conditions": [
+        [
+          "急、慢性胰腺炎",
+          "常见相关因素包括胆结石和大量饮酒。"
+        ],
+        [
+          "2型糖尿病",
+          "涉及胰岛素抵抗及胰岛功能变化，并非只由胰腺单个器官造成。"
+        ]
+      ],
+      "habits": [
+        "不吸烟、避免大量饮酒；评估胆结石和明显升高的甘油三酯。",
+        "保持活动、管理体重；有糖尿病家族史等风险者按医嘱检测血糖。"
+      ],
+      "foods": [
+        "饮水替代含糖饮料，主食控制份量并搭配蔬菜和蛋白质。",
+        "避免长期过量进食；已确诊胰腺炎者按医生或营养师安排饮食。"
+      ],
+      "note": "胰腺炎急性发作必须就医，不能在家靠禁食或喝粥治疗。",
+      "urgent": "持续剧烈上腹痛向背部放射，伴反复呕吐、发热或虚弱：急诊。",
+      "soon": "不明原因消瘦、油脂便、黄疸或新发现明显血糖异常，及时就医。",
+      "refs": [
+        "pancreas",
+        "diabetes"
+      ],
+      "rects": [
+        [
+          790,
+          776,
+          111,
+          46
+        ]
+      ],
+      "point": [
+        553,
+        794
+      ]
+    },
+    {
+      "id": "adrenal",
+      "name": "肾上腺",
+      "system": "内分泌系统",
+      "role": "分泌皮质醇、醛固酮等激素，位于肾脏上方。",
+      "conditions": [
+        [
+          "肾上腺结节及激素异常",
+          "结节常偶然发现，需评估是否分泌过多激素。"
+        ],
+        [
+          "肾上腺功能不全",
+          "并不常见，可与自身免疫或长期激素用药等相关。"
+        ]
+      ],
+      "habits": [
+        "激素类药物按医嘱使用，长期服用者不能自行突然停药。",
+        "发现肾上腺结节、顽固高血压或低钾时由内分泌科评估。"
+      ],
+      "foods": [
+        "通常均衡饮食即可，没有肾上腺排毒或修复食谱。",
+        "确诊功能不全者的盐、水及营养需求可能特殊，由医生个体指导。"
+      ],
+      "note": "肾上腺疲劳不是可用食补自行诊断的疾病；这些疾病通常没有明确的饮食一级预防方法。",
+      "urgent": "已知功能不全者出现持续呕吐、严重虚弱、低血压或意识异常：按已有急救方案处理并立即120。",
+      "soon": "持续乏力、体重下降、反复低血压或已发现结节，应就医。",
+      "refs": [
+        "adrenal",
+        "adrenalTx"
+      ],
+      "rects": [
+        [
+          108,
+          790,
+          111,
+          48
+        ],
+        [
+          790,
+          820,
+          112,
+          45
+        ]
+      ],
+      "point": [
+        374,
+        818
+      ]
+    },
+    {
+      "id": "kidney",
+      "name": "肾脏",
+      "system": "泌尿系统",
+      "role": "过滤血液，调节水、电解质和酸碱平衡。",
+      "conditions": [
+        [
+          "慢性肾病",
+          "糖尿病、高血压是重要病因，早期可没有症状。"
+        ],
+        [
+          "肾结石、肾盂肾炎",
+          "可出现腰痛、血尿或发热。"
+        ]
+      ],
+      "habits": [
+        "控制血压与血糖；有风险者检查肾功能及尿白蛋白。",
+        "不自行长期服用止痛药或成分不明草药；尿路感染及时治疗。"
+      ],
+      "foods": [
+        "少盐，避免长期过量蛋白补剂；无液体限制者适量饮水。",
+        "结石饮食按结石类型调整，不要一律停奶或禁所有含钙食物。"
+      ],
+      "note": "已有肾病时，蛋白质、钾、磷和饮水量要个体制定；不要自行使用含钾低钠盐。",
+      "urgent": "发热寒战伴腰痛、明显少尿或无尿，或血尿伴血块与排尿困难：急诊。",
+      "soon": "持续泡沫尿、水肿、血尿或肾功能异常，应就诊。",
+      "refs": [
+        "kidney",
+        "stones"
+      ],
+      "rects": [
+        [
+          129,
+          842,
+          97,
+          48
+        ],
+        [
+          790,
+          865,
+          112,
+          47
+        ]
+      ],
+      "point": [
+        344,
+        868
+      ]
+    },
+    {
+      "id": "ureter",
+      "name": "输尿管",
+      "system": "泌尿系统",
+      "role": "将肾脏产生的尿液送入膀胱。",
+      "conditions": [
+        [
+          "输尿管结石",
+          "可引起阵发性剧烈腰腹痛与血尿。"
+        ],
+        [
+          "输尿管梗阻",
+          "结石、狭窄等可能导致肾积水。"
+        ]
+      ],
+      "habits": [
+        "有结石史者分析结石类型，与医生制定复发预防。",
+        "反复腰痛或感染应检查梗阻，不靠大量灌水硬排石。"
+      ],
+      "foods": [
+        "无心肾液体限制时分次饮水，减少高盐饮食。",
+        "正常食物来源钙通常应保留；草酸和动物蛋白限制按结石类型决定。"
+      ],
+      "note": "结石合并感染或梗阻可能危及肾功能，喝水不能替代及时处理。",
+      "urgent": "腰腹痛伴发热寒战、无尿，或只有一个肾时发生急性腰痛：立即急诊。",
+      "soon": "反复绞痛、血尿、检查发现肾积水，需泌尿外科评估。",
+      "refs": [
+        "stones",
+        "kidney"
+      ],
+      "rects": [
+        [
+          112,
+          910,
+          120,
+          48
+        ],
+        [
+          790,
+          910,
+          112,
+          48
+        ]
+      ],
+      "point": [
+        375,
+        934
+      ]
+    },
+    {
+      "id": "bladder",
+      "name": "膀胱",
+      "system": "泌尿系统",
+      "role": "暂时储存尿液。",
+      "conditions": [
+        [
+          "膀胱炎",
+          "常有尿频、尿急、尿痛。"
+        ],
+        [
+          "膀胱过度活动、尿失禁",
+          "可表现为尿急和漏尿；原因需要评估。"
+        ]
+      ],
+      "habits": [
+        "有尿意及时排尿，避免长期憋尿；保持温和清洁。",
+        "戒烟，管理便秘；反复尿路感染先确认病因。"
+      ],
+      "foods": [
+        "在没有液体限制时适量饮水，白水为主。",
+        "咖啡或酒精若加重尿急可减少；蔓越莓不能治疗已经发生的感染。"
+      ],
+      "note": "反复感染应由医生制定预防方案；不要仅凭尿频自行吃抗生素。",
+      "urgent": "排不出尿伴下腹胀痛、发热寒战伴腰痛、血块堵塞：急诊。",
+      "soon": "肉眼血尿即使不痛也应检查；尿痛或反复漏尿及时就诊。",
+      "refs": [
+        "bladder",
+        "bladderCare"
+      ],
+      "rects": [
+        [
+          786,
+          1054,
+          113,
+          48
+        ]
+      ],
+      "point": [
+        524,
+        1078
+      ]
+    },
+    {
+      "id": "urethra",
+      "name": "尿道",
+      "system": "泌尿系统",
+      "role": "将尿液排出体外。",
+      "conditions": [
+        [
+          "尿道炎",
+          "可由性传播感染或其他病原体引起。"
+        ],
+        [
+          "尿道狭窄",
+          "可与损伤、感染或操作史有关。"
+        ]
+      ],
+      "habits": [
+        "性接触时正确使用安全套，按暴露风险检测性传播感染。",
+        "有分泌物或尿痛时检查；确诊性传播感染后伴侣也需按医嘱处理。"
+      ],
+      "foods": [
+        "正常均衡饮食，适量饮水即可。",
+        "没有食物能杀灭尿道病原体，避免用偏方拖延检查。"
+      ],
+      "note": "饮食不能预防所有尿道炎，也不能消除尿道狭窄。",
+      "urgent": "完全不能排尿、发热伴明显虚弱或血尿堵塞：急诊。",
+      "soon": "尿道分泌物、尿痛、尿线明显变细，应泌尿外科或相关门诊就诊。",
+      "refs": [
+        "epididymis",
+        "bladder",
+        "urethra"
+      ],
+      "rects": [
+        [
+          790,
+          1108,
+          111,
+          46
+        ]
+      ],
+      "point": [
+        497,
+        1132
+      ]
+    },
+    {
+      "id": "smallintestine",
+      "name": "小肠",
+      "system": "消化系统",
+      "role": "完成大部分营养消化和吸收。",
+      "conditions": [
+        [
+          "感染性肠炎",
+          "可由污染的食物或水引起腹泻。"
+        ],
+        [
+          "乳糜泻、克罗恩病",
+          "属于需要专门诊治的免疫相关疾病，并非普通吃坏肚子。"
+        ]
+      ],
+      "habits": [
+        "注意洗手、生熟分开及食物充分加热。",
+        "长期腹泻、体重下降或贫血时查明原因，不长期自行忌口。"
+      ],
+      "foods": [
+        "健康人食物多样，纤维逐步增加；腹泻时注意水和电解质补充。",
+        "确诊乳糜泻才需严格无麸质饮食，检查前不自行去除麸质。"
+      ],
+      "note": "炎症性肠病发作期、肠狭窄或术后，纤维与食物质地需个体调整。",
+      "urgent": "剧烈腹痛伴持续呕吐、不排气排便，或血便、脱水伴昏沉：急诊。",
+      "soon": "腹泻反复或持续、夜间症状、消瘦或贫血，及时消化科评估。",
+      "refs": [
+        "celiac",
+        "celiacTest",
+        "foodSafety"
+      ],
+      "rects": [
+        [
+          131,
+          968,
+          103,
+          46
+        ]
+      ],
+      "point": [
+        466,
+        987
+      ]
+    },
+    {
+      "id": "colon",
+      "name": "大肠",
+      "system": "消化系统",
+      "role": "吸收水分、形成粪便。",
+      "conditions": [
+        [
+          "便秘、肠易激综合征",
+          "可有排便改变、腹痛或腹胀。"
+        ],
+        [
+          "息肉、结直肠癌",
+          "部分息肉可进展为癌，规范筛查很重要。"
+        ]
+      ],
+      "habits": [
+        "规律活动、及时排便；避免长期依赖所谓排毒清肠。",
+        "根据年龄、家族史和当地指南讨论粪便检查或肠镜筛查。"
+      ],
+      "foods": [
+        "逐步增加燕麦、全谷物、蔬菜、豆类等纤维来源。",
+        "少吃加工肉，适量红肉；肠易激者避免自行长期严格低FODMAP饮食。"
+      ],
+      "note": "膳食有助整体风险管理，但不能替代肠癌筛查；已有狭窄或梗阻风险时不盲目增纤维。",
+      "urgent": "剧烈腹痛、腹胀伴不排气排便，或大量便血、晕厥：急诊。",
+      "soon": "便血、持续排便习惯改变、贫血或不明原因消瘦，应尽快就诊。",
+      "refs": [
+        "colon",
+        "screening"
+      ],
+      "rects": [
+        [
+          790,
+          973,
+          111,
+          47
+        ]
+      ],
+      "point": [
+        655,
+        996
+      ]
+    },
+    {
+      "id": "appendix",
+      "name": "阑尾",
+      "system": "消化系统",
+      "role": "与肠道免疫组织有关，不是消化必需器官。",
+      "conditions": [
+        [
+          "急性阑尾炎",
+          "可由阑尾管腔阻塞等引起，是常见外科急腹症。"
+        ],
+        [
+          "穿孔、脓肿",
+          "是阑尾炎的并发症，需要及时治疗。"
+        ]
+      ],
+      "habits": [
+        "没有得到充分证实、能可靠预防阑尾炎的生活方式。",
+        "出现持续加重腹痛及时就医，不靠忍痛观察来预防并发症。"
+      ],
+      "foods": [
+        "日常均衡饮食即可，没有预防阑尾炎的特定食物。",
+        "疑似急性发作时立即就医，是否能进食饮水听医护指导。"
+      ],
+      "note": "不把饭后运动、果籽或某一种食物简单归为阑尾炎原因。",
+      "urgent": "持续加重的腹痛，尤其从肚脐周围转至右下腹，伴发热、恶心或呕吐：立即急诊。",
+      "soon": "腹痛位置不典型也可能有严重病因，持续或加重时当天评估。",
+      "refs": [
+        "appendix"
+      ],
+      "rects": [
+        [
+          143,
+          1037,
+          88,
+          45
+        ]
+      ],
+      "point": [
+        354,
+        1057
+      ]
+    },
+    {
+      "id": "rectum",
+      "name": "直肠",
+      "system": "消化系统",
+      "role": "储存粪便并参与排便。",
+      "conditions": [
+        [
+          "痔相关出血、直肠炎",
+          "痔涉及肛管与直肠末端；不同原因出血需区分。"
+        ],
+        [
+          "直肠息肉、直肠癌",
+          "不能仅凭便血颜色判断是不是痔。"
+        ]
+      ],
+      "habits": [
+        "有便意就排便，不长期用力或久坐马桶。",
+        "维持活动，按个人风险参加结直肠癌筛查。"
+      ],
+      "foods": [
+        "无禁忌者逐步增加蔬菜、豆类和全谷物，配合足量饮水。",
+        "少加工肉；痔或便秘时纤维有帮助，但不能治疗所有直肠出血原因。"
+      ],
+      "note": "新出现或反复便血应查明病因，不要默认都是痔疮。",
+      "urgent": "大量便血、黑便伴头晕心慌、晕厥或剧烈腹痛：急诊。",
+      "soon": "反复便血、里急后重、排便改变或贫血，及时检查。",
+      "refs": [
+        "hemorrhoids",
+        "screening"
+      ],
+      "rects": [
+        [
+          153,
+          1104,
+          79,
+          49
+        ]
+      ],
+      "point": [
+        451,
+        1128
+      ]
+    },
+    {
+      "id": "skin",
+      "name": "皮肤",
+      "system": "免疫与皮肤",
+      "role": "构成身体屏障，参与感觉与体温调节。",
+      "conditions": [
+        [
+          "痤疮、湿疹、接触性皮炎",
+          "常见但病因不同，护理、用药与是否需要避开诱因应分别判断。"
+        ],
+        [
+          "足癣等真菌感染",
+          "可有瘙痒、脱屑、裂口，尤其趾缝；有传染与复发可能。"
+        ],
+        [
+          "日晒损伤、皮肤癌",
+          "紫外线是可干预风险，防晒比依赖护肤食品更有依据。"
+        ]
+      ],
+      "habits": [
+        "温和清洁与保湿，避免过度搓洗；湿疹者减少已知刺激物，不自行长期涂成分不明药膏。",
+        "遮阳、衣物防护，外露处使用广谱SPF30及以上防晒并按说明补涂。",
+        "保持趾缝干燥，勤换袜子，不共用鞋袜、毛巾；疑似真菌感染按病因治疗，不自行只涂激素。"
+      ],
+      "foods": [
+        "正常摄入蔬果、全谷物及蛋白质，避免营养单一。",
+        "没有明确过敏证据时，不盲目禁掉所有蛋、奶、鱼；个体饮食诱因可记录后咨询。"
+      ],
+      "note": "足癣、湿疹和过敏看起来可能相似，处理不同；胶原蛋白、排毒饮品不能替代防晒和皮肤病治疗。",
+      "urgent": "皮疹伴呼吸困难、口唇或舌肿胀，或大片水疱与黏膜破损：急诊。",
+      "soon": "痣快速改变、皮损反复出血或长期不愈，尽快皮肤科评估。",
+      "refs": [
+        "skin",
+        "skinDiet",
+        "eczemaDiet",
+        "athletesFoot"
+      ],
+      "rects": [
+        [
+          774,
+          91,
+          236,
+          233
+        ]
+      ],
+      "point": [
+        904,
+        201
+      ],
+      "aliases": [
+        "皮肤",
+        "脚气",
+        "真菌",
+        "湿疹",
+        "痘痘",
+        "痤疮",
+        "皮炎"
+      ]
+    },
+    {
+      "id": "ovary",
+      "name": "卵巢",
+      "system": "女性生殖系统",
+      "role": "产生卵子并分泌相关激素。",
+      "conditions": [
+        [
+          "卵巢囊肿",
+          "不少为生理性，是否处理取决于类型、大小和症状。"
+        ],
+        [
+          "卵巢扭转或囊肿破裂",
+          "不常见，但急性剧痛时必须排除。"
+        ]
+      ],
+      "habits": [
+        "记录月经与疼痛变化，已知囊肿按医嘱复查。",
+        "保持适宜体重和规律活动有益整体健康，但不能保证预防囊肿。"
+      ],
+      "foods": [
+        "均衡吃全谷物、蔬菜、豆类和优质蛋白。",
+        "没有消囊肿食谱，不自行用激素类或所谓卵巢保养产品。"
+      ],
+      "note": "普通风险、无症状人群不宜把频繁CA125或超声当作通用卵巢癌筛查；有遗传高风险者另行评估。",
+      "urgent": "突然单侧下腹剧痛，伴恶心、呕吐、晕厥：急诊。",
+      "soon": "持续腹胀、早饱、盆腔痛或月经异常，应妇科评估。",
+      "refs": [
+        "ovary",
+        "ovaryScreen"
+      ],
+      "rects": [
+        [
+          20,
+          1323,
+          89,
+          45
+        ],
+        [
+          421,
+          1322,
+          75,
+          45
+        ]
+      ],
+      "point": [
+        187,
+        1346
+      ]
+    },
+    {
+      "id": "fallopian",
+      "name": "输卵管",
+      "system": "女性生殖系统",
+      "role": "运送卵子，是通常发生受精的部位。",
+      "conditions": [
+        [
+          "输卵管炎、积水或堵塞",
+          "可与盆腔感染及瘢痕相关。"
+        ],
+        [
+          "异位妊娠",
+          "多数发生在输卵管，破裂可危及生命。"
+        ]
+      ],
+      "habits": [
+        "正确使用安全套，按性传播感染风险检测并及时治疗。",
+        "不做阴道冲洗；确诊盆腔炎后完成治疗和必要伴侣管理。"
+      ],
+      "foods": [
+        "均衡饮食即可，没有疏通输卵管的食物。",
+        "备孕营养可咨询医生，食补不能修复已形成的管腔瘢痕。"
+      ],
+      "note": "防治感染能减少部分输卵管损伤；不能预防所有异位妊娠。",
+      "urgent": "可能怀孕时腹痛或阴道出血，尤其伴肩痛、头晕或晕厥：立即急诊，严重时120。",
+      "soon": "盆腔痛伴发热、分泌物异常，或备孕困难，及时就诊。",
+      "refs": [
+        "pid"
+      ],
+      "rects": [
+        [
+          21,
+          1262,
+          92,
+          45
+        ],
+        [
+          421,
+          1261,
+          76,
+          45
+        ]
+      ],
+      "point": [
+        144,
+        1288
+      ]
+    },
+    {
+      "id": "uterus",
+      "name": "子宫",
+      "system": "女性生殖系统",
+      "role": "参与月经并在妊娠时支持胚胎发育；子宫颈位于下端。",
+      "conditions": [
+        [
+          "子宫肌瘤、内膜息肉",
+          "可导致经量多或异常出血，也可能没有症状。"
+        ],
+        [
+          "子宫颈病变",
+          "持续高危型HPV感染与宫颈癌相关。"
+        ]
+      ],
+      "habits": [
+        "记录异常出血，按年龄与风险遵循当地宫颈筛查建议。",
+        "符合条件时接种HPV疫苗；接种后仍需按建议筛查。"
+      ],
+      "foods": [
+        "均衡饮食；经量多者可选瘦肉、豆类等含铁食物。",
+        "有贫血时需化验明确并按医嘱补铁，食补未必足够。"
+      ],
+      "note": "没有食物能消除肌瘤；宫颈筛查并不是筛查所有子宫、卵巢疾病。",
+      "urgent": "大量阴道出血伴头晕心慌、晕厥，或可能怀孕时腹痛出血：急诊。",
+      "soon": "绝经后出血、性交后出血、经量明显增多或持续不规则出血，应检查。",
+      "refs": [
+        "fibroids",
+        "hpv"
+      ],
+      "rects": [
+        [
+          357,
+          1368,
+          82,
+          45
+        ]
+      ],
+      "point": [
+        272,
+        1367
+      ]
+    },
+    {
+      "id": "vagina",
+      "name": "阴道",
+      "system": "女性生殖系统",
+      "role": "连接子宫颈与体外，具有自身微生态环境。",
+      "conditions": [
+        [
+          "阴道炎",
+          "可与念珠菌、性传播感染或其他原因有关。"
+        ],
+        [
+          "绝经相关干燥与炎症",
+          "激素变化可引起疼痛、不适。"
+        ]
+      ],
+      "habits": [
+        "仅温和清洁外阴，不冲洗阴道内部，不使用香味清洁产品。",
+        "根据感染风险使用安全套；反复症状要检查病原和病因。"
+      ],
+      "foods": [
+        "一般均衡饮食即可；酸奶可正常吃，但不能作为阴道感染治疗。",
+        "避免把食物、偏方或未经批准产品放入阴道。"
+      ],
+      "note": "瘙痒和分泌物异常的原因不同，不要每次都自行按霉菌感染用药。",
+      "urgent": "发热、明显下腹痛、可能怀孕或严重全身不适时，及时急诊评估。",
+      "soon": "异常分泌物、瘙痒、异味、性交痛或反复不适，应就诊。",
+      "refs": [
+        "vagina",
+        "pid"
+      ],
+      "rects": [
+        [
+          360,
+          1417,
+          82,
+          46
+        ]
+      ],
+      "point": [
+        277,
+        1449
+      ]
+    },
+    {
+      "id": "testis",
+      "name": "睾丸",
+      "system": "男性生殖系统",
+      "role": "产生精子及睾酮。",
+      "conditions": [
+        [
+          "睾丸炎",
+          "可与感染有关，需要判断原因。"
+        ],
+        [
+          "睾丸扭转",
+          "属于必须迅速处理的急症，饮食不能预防。"
+        ]
+      ],
+      "habits": [
+        "运动有撞击风险时使用防护，注意性传播感染预防。",
+        "发现新肿块或大小、触感变化及时就诊，不自行按摩肿块。"
+      ],
+      "foods": [
+        "均衡摄入蛋白质、蔬菜、全谷物即可。",
+        "没有壮阳或补锌食物能治疗睾丸病；未明确缺乏时不大剂量补锌。"
+      ],
+      "note": "突发疼痛不能先自行判断为普通炎症；扭转拖延可能造成睾丸损伤。",
+      "urgent": "突发单侧睾丸剧痛、肿胀，尤其伴恶心呕吐：立即急诊，不等待观察。",
+      "soon": "无痛性硬块、持续肿胀或不适，应尽快泌尿外科检查。",
+      "refs": [
+        "testis",
+        "epididymis"
+      ],
+      "rects": [
+        [
+          541,
+          1424,
+          80,
+          45
+        ]
+      ],
+      "point": [
+        711,
+        1441
+      ]
+    },
+    {
+      "id": "epididymis",
+      "name": "附睾",
+      "system": "男性生殖系统",
+      "role": "帮助精子成熟与储存。",
+      "conditions": [
+        [
+          "附睾炎",
+          "可由性传播感染或泌尿道病原体引起。"
+        ],
+        [
+          "附睾囊肿",
+          "多为良性，需与其他阴囊肿块区分。"
+        ]
+      ],
+      "habits": [
+        "正确使用安全套，尿路症状及时评估。",
+        "确诊感染后遵医嘱治疗，涉及性传播感染时配合伴侣处理。"
+      ],
+      "foods": [
+        "正常均衡饮食、适量饮水，不依赖清热或消炎食品。",
+        "食物不能清除感染，也不能消除囊肿。"
+      ],
+      "note": "不是所有阴囊痛都是附睾炎，急性疼痛先排除睾丸扭转。",
+      "urgent": "突发剧烈单侧阴囊痛、恶心呕吐：立即急诊；伴高热和明显虚弱也需急诊。",
+      "soon": "逐渐加重的阴囊疼痛、肿胀或尿道分泌物，应尽快检查。",
+      "refs": [
+        "epididymis",
+        "testis"
+      ],
+      "rects": [
+        [
+          541,
+          1377,
+          82,
+          44
+        ]
+      ],
+      "point": [
+        676,
+        1398
+      ]
+    },
+    {
+      "id": "vas",
+      "name": "输精管",
+      "system": "男性生殖系统",
+      "role": "将精子从附睾向射精管方向输送。",
+      "conditions": [
+        [
+          "输精管梗阻",
+          "可与感染、手术或先天因素有关。"
+        ],
+        [
+          "生殖道炎症相关损伤",
+          "属于相关问题，并非健康人常见独立疾病。"
+        ]
+      ],
+      "habits": [
+        "降低性传播感染风险，泌尿生殖道感染及时诊治。",
+        "有生育困难时夫妻双方一起评估，不自行使用激素或偏方。"
+      ],
+      "foods": [
+        "均衡饮食、保持适宜体重即可。",
+        "没有疏通输精管的食物；保健品不能修复梗阻。"
+      ],
+      "note": "先天或术后梗阻通常不能靠日常保养逆转，需由泌尿男科按病因处理。",
+      "urgent": "合并急性阴囊剧痛、发热或明显肿胀时，尽快急诊。",
+      "soon": "持续疼痛、反复感染或生育困难，应泌尿男科评估。",
+      "refs": [
+        "epididymis",
+        "vas"
+      ],
+      "rects": [
+        [
+          539,
+          1297,
+          89,
+          44
+        ]
+      ],
+      "point": [
+        660,
+        1317
+      ]
+    },
+    {
+      "id": "seminal",
+      "name": "精囊",
+      "system": "男性生殖系统",
+      "role": "分泌精液中的部分液体。",
+      "conditions": [
+        [
+          "精囊及邻近生殖道炎症",
+          "可能出现射精痛或血精。"
+        ],
+        [
+          "精囊囊肿、射精管梗阻",
+          "相对少见，需专科评估。"
+        ]
+      ],
+      "habits": [
+        "减少性传播感染风险，尿路或生殖道感染及时就诊。",
+        "有反复血精时评估，不自行长期使用抗生素。"
+      ],
+      "foods": [
+        "均衡饮食即可，没有证据支持专门养精囊的食物。",
+        "若饮酒或某些饮品加重自身不适，可减少，但不能代替查因。"
+      ],
+      "note": "血精常为良性原因，但仍应就医判断；不等于一定是精囊炎，也不等于一定是肿瘤。",
+      "urgent": "血精同时伴高热、剧烈疼痛、尿潴留或明显虚弱：急诊。",
+      "soon": "首次、反复或持续血精、射精疼痛，应就诊评估。",
+      "refs": [
+        "semen",
+        "seminal"
+      ],
+      "rects": [
+        [
+          907,
+          1280,
+          93,
+          46
+        ]
+      ],
+      "point": [
+        832,
+        1301
+      ]
+    },
+    {
+      "id": "prostate",
+      "name": "前列腺",
+      "system": "男性生殖系统",
+      "role": "分泌部分精液成分，位于膀胱下方、包绕尿道。",
+      "conditions": [
+        [
+          "前列腺增生",
+          "随年龄增加更常见，可影响排尿。"
+        ],
+        [
+          "前列腺炎、慢性盆腔疼痛",
+          "可能有排尿不适或会阴疼痛，不一定是细菌感染。"
+        ]
+      ],
+      "habits": [
+        "有尿频、尿线变细、排尿困难时及时评估。",
+        "保持活动；若久坐或骑行明显加重疼痛，可调整活动方式。"
+      ],
+      "foods": [
+        "均衡饮食即可；咖啡、酒精若加重尿频可减少。",
+        "没有证据证明番茄、南瓜子等能可靠预防增生或治疗前列腺炎。"
+      ],
+      "note": "前列腺癌筛查需结合年龄、家族史和本人意愿讨论，不能把每年PSA作为所有人的统一要求。",
+      "urgent": "完全不能排尿，或发热寒战伴尿痛、会阴痛：急诊。",
+      "soon": "持续排尿改变、肉眼血尿、会阴痛，应泌尿外科就诊。",
+      "refs": [
+        "prostate",
+        "prostateScreen"
+      ],
+      "rects": [
+        [
+          900,
+          1331,
+          110,
+          46
+        ]
+      ],
+      "point": [
+        786,
+        1356
+      ]
+    },
+    {
+      "id": "teeth",
+      "name": "牙齿与牙龈",
+      "system": "五官与口腔",
+      "aliases": [
+        "牙齿",
+        "口腔",
+        "牙周",
+        "蛀牙"
+      ],
+      "role": "牙齿负责咀嚼，牙龈与牙周组织帮助固定、保护牙齿。",
+      "conditions": [
+        [
+          "龋齿（蛀牙）、牙髓炎",
+          "牙菌斑利用糖产酸，可破坏牙体；加深后可能引起牙髓疼痛。"
+        ],
+        [
+          "牙龈炎、牙周炎",
+          "可出现牙龈红肿、刷牙出血；发展后可能造成牙齿松动。"
+        ]
+      ],
+      "habits": [
+        "每天用含氟牙膏刷牙两次，每次约两分钟；刷后吐掉泡沫，不立即大量漱口。",
+        "每天用牙线或合适的牙间刷清洁牙缝；戒烟，按口腔风险定期检查和专业清洁。"
+      ],
+      "foods": [
+        "减少含糖零食、甜饮、蜂蜜及果汁，尤其不要全天频繁吃糖或小口啜饮甜饮。",
+        "优先白水和完整水果，均衡摄入奶或强化替代品、豆制品等；不靠硬啃骨头或坚果壳锻炼牙齿。"
+      ],
+      "note": "牙龈出血常提示炎症，不能一概归为缺维生素；补钙、漱口水和止痛药都不能补好已经形成的龋洞。",
+      "urgent": "牙痛伴口面部或颈部迅速肿胀、吞咽或呼吸困难：立即急诊，呼吸困难拨120。",
+      "soon": "持续牙痛、反复牙龈出血、牙齿松动或牙龈起脓包，应尽快看口腔科。",
+      "refs": [
+        "teeth",
+        "gums",
+        "sugarTeeth",
+        "dentalUrgent"
+      ],
+      "rects": [],
+      "point": null
+    },
+    {
+      "id": "eyes",
+      "name": "眼睛",
+      "system": "五官与口腔",
+      "aliases": [
+        "眼球",
+        "眼底",
+        "视力",
+        "近视",
+        "干眼",
+        "白内障",
+        "青光眼"
+      ],
+      "role": "接收光线并形成视觉，角膜、晶状体、视网膜与视神经等共同工作。",
+      "conditions": [
+        [
+          "屈光不正、干眼",
+          "近视等需要验光评估；干涩、异物感也可能与眼表问题相关。"
+        ],
+        [
+          "白内障、青光眼、糖尿病视网膜病变",
+          "有些早期不明显，需根据年龄、病史和家族史安排眼科检查。"
+        ]
+      ],
+      "habits": [
+        "近距离工作时规律看远、主动眨眼；可尝试每20分钟看约6米外20秒，缓解视疲劳。",
+        "户外做好防紫外线和作业防护；不戴隐形眼镜睡觉或游泳，按要求清洁更换；控制血糖并按风险查眼底。"
+      ],
+      "foods": [
+        "常吃深绿叶菜、其他蔬果以及鱼、蛋、豆类等，保持营养多样。",
+        "胡萝卜等食物可正常吃，但不能逆转近视或治疗青光眼；不自行大剂量补维生素A。"
+      ],
+      "note": "护眼食物和眼保健操不能替代验光或眼病治疗；屏幕休息主要帮助缓解疲劳，不能保证预防近视。",
+      "urgent": "突然视力下降、眼前出现幕布样黑影或闪光飞蚊骤增，或明显眼痛伴恶心：立即眼科急诊。",
+      "soon": "持续干涩、反复红眼、视物模糊或看东西变形，应眼科评估；检查频率按个人风险决定。",
+      "refs": [
+        "eyes",
+        "eyeExam",
+        "retina"
+      ],
+      "rects": [],
+      "point": null
+    },
+    {
+      "id": "nose",
+      "name": "鼻子",
+      "system": "五官与口腔",
+      "aliases": [
+        "鼻腔",
+        "鼻炎",
+        "鼻窦",
+        "鼻塞",
+        "鼻血"
+      ],
+      "role": "过滤、加温和湿润吸入空气，并参与嗅觉。",
+      "conditions": [
+        [
+          "过敏性鼻炎",
+          "常有喷嚏、鼻痒、清水鼻涕，与花粉、尘螨等过敏原相关。"
+        ],
+        [
+          "鼻窦炎",
+          "可出现鼻塞、面部胀痛、嗅觉下降，原因不一定是细菌。"
+        ]
+      ],
+      "habits": [
+        "尽量减少已知过敏原、烟雾及粉尘暴露，不反复抠挖鼻腔。",
+        "需要盐水喷鼻或冲洗时按说明操作；冲洗只用蒸馏水、无菌水或煮沸后冷却的水，并清洁器具。"
+      ],
+      "foods": [
+        "正常均衡饮食、适量饮水；没有能根治过敏性鼻炎的食物。",
+        "没有明确食物过敏时不必统一禁掉牛奶、鸡蛋或海鲜；有明确过敏者避开相应食品。"
+      ],
+      "note": "能直接饮用的自来水不等于适合直接洗鼻；不要自行长期依赖快速通鼻的减充血喷剂，使用时长遵医嘱或说明。",
+      "urgent": "鼻部症状伴眼周明显肿胀、视力变化、严重头痛或意识异常，或大量鼻出血难止伴头晕：急诊。",
+      "soon": "持续单侧鼻塞、反复单侧血性分泌物，或鼻炎鼻窦症状持续、反复且影响睡眠，应耳鼻喉科评估。",
+      "refs": [
+        "rhinitis",
+        "sinusitis",
+        "nasalWater",
+        "nosebleed"
+      ],
+      "rects": [],
+      "point": null
+    },
+    {
+      "id": "ears",
+      "name": "耳朵",
+      "system": "五官与口腔",
+      "aliases": [
+        "耳道",
+        "听力",
+        "耳鸣",
+        "耳聋",
+        "中耳炎"
+      ],
+      "role": "负责听觉，内耳也参与身体平衡。",
+      "conditions": [
+        [
+          "耵聍栓塞、外耳道炎、中耳炎",
+          "可能造成耳闷、耳痛、分泌物或听力改变，需区分病因。"
+        ],
+        [
+          "噪声相关听力损伤、耳鸣",
+          "音量过大或暴露过久可损伤听力，耳鸣并不只有一种原因。"
+        ]
+      ],
+      "habits": [
+        "只清洁外耳，不用棉签、挖耳勺等伸入耳道，不自行滴油或用耳烛。",
+        "降低耳机音量和连续聆听时长，在强噪声环境使用合适耳塞或耳罩；有变化时检查听力。"
+      ],
+      "foods": [
+        "均衡饮食，帮助管理血压、血糖等整体健康风险。",
+        "没有食物能把已经受损的听觉毛细胞补回来，也没有通用的食物可治耳鸣。"
+      ],
+      "note": "突然耳闷并伴听力下降，不能先当作上火或耳屎堵住等待；需要尽快排除突发性听力损失。",
+      "urgent": "突然一侧或双侧听力下降：立即就医，争取当天耳鼻喉科或急诊评估；伴面瘫、肢体无力时立即120。",
+      "soon": "耳痛、流脓、反复眩晕、持续耳鸣或逐渐听不清，应耳鼻喉科检查，不自行掏耳。",
+      "refs": [
+        "ears",
+        "noise",
+        "suddenHearing"
+      ],
+      "rects": [],
+      "point": null
+    },
+    {
+      "id": "upperlimbs",
+      "name": "上肢（肩肘）",
+      "system": "四肢与关节",
+      "aliases": [
+        "胳膊",
+        "手臂",
+        "肩关节",
+        "肩周炎",
+        "肩袖",
+        "肘关节",
+        "网球肘"
+      ],
+      "role": "肩、上臂、肘与前臂共同完成抬举、旋转和搬持。",
+      "conditions": [
+        [
+          "肩袖相关疼痛、冻结肩",
+          "可引起抬臂疼痛或活动受限，不是所有肩痛都叫肩周炎。"
+        ],
+        [
+          "网球肘等肌腱劳损",
+          "重复抓握、扭转或负荷变化可能诱发肘部疼痛。"
+        ]
+      ],
+      "habits": [
+        "运动和搬重物循序渐进，避免突然增加过头举物或反复用力抓握。",
+        "调整工作姿势与动作，交替任务；在耐受范围保持活动，持续疼痛时按评估做康复训练。"
+      ],
+      "foods": [
+        "保证正常能量和蛋白质，选择鱼、蛋、奶或豆制品等。",
+        "奶、强化替代品、豆制品等可提供钙；是否需要钙或维生素D补充按风险咨询。"
+      ],
+      "note": "骨头汤不能修复肩袖或肌腱；没有统一的肩肘保养食谱。痛时不强行拉扯，也不长期完全不动。",
+      "urgent": "外伤后明显变形、无法活动、手臂发冷发白或麻木；手臂痛伴胸闷、出汗或气短：急诊，疑似心脏急症立即120。",
+      "soon": "肩肘痛超过两周不改善、持续夜痛、力量下降或活动越来越受限，应骨科或康复科评估。",
+      "refs": [
+        "shoulder",
+        "elbow",
+        "boneNutrition"
+      ],
+      "rects": [],
+      "point": null
+    },
+    {
+      "id": "hands",
+      "name": "手腕与手部",
+      "system": "四肢与关节",
+      "aliases": [
+        "手指",
+        "手掌",
+        "手麻",
+        "腕管",
+        "腱鞘",
+        "手腕",
+        "鼠标手"
+      ],
+      "role": "完成精细操作、抓握与触觉感知。",
+      "conditions": [
+        [
+          "腕管综合征",
+          "腕部神经受压可导致手麻、夜间症状或握力下降。"
+        ],
+        [
+          "肌腱劳损、扭伤",
+          "重复用力、长时间维持姿势或外伤可导致疼痛。"
+        ]
+      ],
+      "habits": [
+        "减少长时间用力抓握和反复弯腕，调整键鼠或工具位置并交替任务。",
+        "活动负荷逐步增加；手麻或无力持续时查因，护具与康复方案根据病因决定。"
+      ],
+      "foods": [
+        "均衡摄入蛋白质、蔬果和谷物即可，没有专门防腱鞘或神经压迫的食品。",
+        "除非评估存在缺乏，不自行大剂量服用维生素B族或其他营养神经产品。"
+      ],
+      "note": "鼠标手只是俗称；颈部问题、神经压迫等也可引起手麻，不能只凭症状自行归因。",
+      "urgent": "外伤后手指畸形、发白发冷、感觉消失，或严重肿胀剧痛：急诊；突发单侧手无力伴说话不清则立即120。",
+      "soon": "夜间反复麻醒、握物掉落、拇指肌肉变薄或疼痛不改善，应就诊评估。",
+      "refs": [
+        "carpal",
+        "sprains"
+      ],
+      "rects": [],
+      "point": null
+    },
+    {
+      "id": "lowerlimbs",
+      "name": "下肢（髋膝）",
+      "system": "四肢与关节",
+      "aliases": [
+        "大腿",
+        "小腿",
+        "腿",
+        "髋关节",
+        "膝盖",
+        "膝关节",
+        "骨关节炎",
+        "腿肿"
+      ],
+      "role": "髋、腿与膝关节共同支持站立、行走与负重。",
+      "conditions": [
+        [
+          "髋膝骨关节炎、肌肉拉伤",
+          "可引起疼痛、僵硬或活动受限，需要区分慢性关节病与急性损伤。"
+        ],
+        [
+          "下肢静脉问题",
+          "腿部肿痛也可能由血栓等造成，不能只当作肌肉劳损。"
+        ]
+      ],
+      "habits": [
+        "根据能力做有氧、肌力与平衡训练；超重者合理减重，出现关节病时制定合适活动方案。",
+        "打断久坐，长途出行时适时走动和活动小腿；术后、长期卧床等高风险情况需医生制定血栓预防。"
+      ],
+      "foods": [
+        "蛋奶鱼肉或豆制品合理搭配，避免减重时过度节食而丢失肌肉。",
+        "保证食物来源钙和适当维生素D；不靠骨汤、胶原蛋白或补品修复磨损关节。"
+      ],
+      "note": "骨关节炎通常仍需要合适的运动，并非越少动越好；急性红肿热痛关节应先查因，不强行锻炼。",
+      "urgent": "突然单侧腿肿痛、发热发红：当天紧急评估，不用按摩处理；伴胸痛、气短或咯血立即120。外伤后不能负重或关节红热伴发热也需急诊。",
+      "soon": "持续髋膝痛、关节反复肿胀、卡住或活动受限，应骨科或相关专科评估。",
+      "refs": [
+        "arthritis",
+        "dvt",
+        "sprains",
+        "boneNutrition"
+      ],
+      "rects": [],
+      "point": null
+    },
+    {
+      "id": "feet",
+      "name": "踝与足部",
+      "system": "四肢与关节",
+      "aliases": [
+        "脚",
+        "脚踝",
+        "足跟",
+        "脚跟",
+        "崴脚",
+        "足底筋膜炎",
+        "踝关节",
+        "脚气"
+      ],
+      "role": "承担负重、缓冲与行走平衡。",
+      "conditions": [
+        [
+          "踝扭伤、足底筋膜炎",
+          "可表现为崴脚肿痛，或晨起第一步足跟痛。"
+        ],
+        [
+          "足癣（脚气）",
+          "属于真菌感染，可出现趾缝瘙痒、脱屑、裂口。"
+        ]
+      ],
+      "habits": [
+        "穿合脚且支撑适宜的鞋，运动量逐步增加，练习平衡与小腿足部力量。",
+        "洗脚后擦干趾缝，鞋袜保持干爽；糖尿病或足部感觉差者每天检查伤口，不赤脚行走。"
+      ],
+      "foods": [
+        "均衡摄入蛋白质和钙来源食物，体重管理有助减轻不必要负荷。",
+        "脚气不能靠忌口治愈；足底痛也不能靠补钙一概解决。"
+      ],
+      "note": "反复崴脚或足跟痛应按病因康复；糖尿病足伤口即使不痛也要重视。",
+      "urgent": "足踝变形、无法负重、脚发白发冷或麻木；伤口红肿迅速扩散、发热，尤其有糖尿病时：尽快急诊。",
+      "soon": "足跟痛或扭伤两周不改善、反复崴脚，或趾缝问题经适当处理仍反复，应就诊。",
+      "refs": [
+        "sprains",
+        "plantar",
+        "athletesFoot",
+        "diabeticFoot"
+      ],
+      "rects": [],
+      "point": null
+    }
+  ]
+}
